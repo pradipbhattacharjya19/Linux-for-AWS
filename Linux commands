@@ -1,0 +1,172 @@
+# Linux Commands Cheat Sheet
+
+## GitHub README Upload
+
+```bash
+nano README.md                          # create/edit README file
+
+git init                                 # initialize git (skip if repo exists)
+git remote add origin https://github.com/username/repo-name.git   # connect to GitHub repo
+
+git status                               # check status (optional)
+git add README.md                        # stage the file
+git commit -m "Add README file"          # commit the change
+git branch -M main                       # set branch name (first push only)
+git push -u origin main                  # push to GitHub
+
+# For later updates:
+git add README.md
+git commit -m "Update README"
+git push
+```
+
+---
+
+## File & Directory Management
+
+```bash
+ls              # list files
+ls -la          # list all files with details
+cd dir/         # change directory
+cd ..           # go up one directory
+pwd             # print working directory
+mkdir dir       # create directory
+mkdir -p a/b/c  # create nested directories
+rmdir dir       # remove empty directory
+rm file         # remove file
+rm -r dir       # remove directory and contents
+rm -rf dir      # force remove (no confirmation)
+cp file1 file2       # copy file
+cp -r dir1 dir2       # copy directory
+mv file1 file2        # move/rename file
+touch file             # create empty file
+find . -name "*.txt"   # find files by name
+locate filename        # locate file (faster search)
+```
+
+---
+
+## Viewing & Editing Files
+
+```bash
+cat file          # print file content
+less file         # view file page by page
+head file         # first 10 lines
+tail file         # last 10 lines
+tail -f file      # follow file (live updates, e.g. logs)
+nano file         # simple text editor
+vim file          # advanced text editor
+echo "text" > file    # write text to file (overwrite)
+echo "text" >> file   # append text to file
+```
+
+---
+
+## Permissions & Ownership
+
+```bash
+chmod 755 file        # change permissions
+chmod +x file          # make file executable
+chown user:group file  # change owner
+sudo command            # run as superuser
+```
+
+---
+
+## Searching & Text Processing
+
+```bash
+grep "text" file           # search text in file
+grep -r "text" dir/        # search recursively
+grep -i "text" file        # case-insensitive search
+wc -l file                  # count lines
+sort file                   # sort lines
+uniq file                   # remove duplicate lines
+cut -d',' -f1 file          # extract column (CSV)
+sed 's/old/new/g' file      # find and replace
+awk '{print $1}' file       # print specific field
+```
+
+---
+
+## System Info & Monitoring
+
+```bash
+top             # live process monitor
+htop            # improved process monitor
+ps aux          # list running processes
+kill PID        # kill process by ID
+killall name    # kill process by name
+df -h           # disk space usage
+du -sh dir/     # directory size
+free -h         # memory usage
+uname -a        # system info
+whoami          # current user
+uptime          # system uptime
+```
+
+---
+
+## Networking
+
+```bash
+ping google.com          # test connectivity
+curl url                  # fetch URL content
+wget url                   # download file
+ssh user@host               # connect via SSH
+scp file user@host:path     # copy file over SSH
+ifconfig / ip a              # show network interfaces
+netstat -tulnp                # show open ports
+```
+
+---
+
+## Package Management (Debian/Ubuntu)
+
+```bash
+sudo apt update              # update package list
+sudo apt upgrade             # upgrade packages
+sudo apt install package     # install package
+sudo apt remove package      # remove package
+```
+
+---
+
+## Compression / Archives
+
+```bash
+tar -czvf archive.tar.gz dir/   # compress
+tar -xzvf archive.tar.gz         # extract
+zip -r archive.zip dir/           # zip
+unzip archive.zip                  # unzip
+```
+
+---
+
+## Git (Version Control)
+
+```bash
+git init
+git clone url
+git status
+git add file
+git commit -m "message"
+git push
+git pull
+git branch
+git checkout branch-name
+git merge branch-name
+git log
+```
+
+---
+
+## Other Useful Commands
+
+```bash
+clear               # clear terminal screen
+history              # show command history
+man command           # manual/help for command
+alias ll='ls -la'     # create shortcut command
+exit                    # exit terminal/session
+```
